@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.local
+*.log
+.DS_Store
+
+# Credentials (never commit these)
+credentials/
+*.pickle
+*-session.json
